@@ -1,0 +1,1272 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bahariye'nin Kahve Durakları | Kadıköy Kahve Rotası</title>
+  <meta name="description" content="Kadıköy Bahariye ve çevresindeki 20 kahveciyi keşfet; favori duraklarını seç ve Google Maps'te yürüyüş rotanı tek dokunuşla aç.">
+  <meta property="og:title" content="Bahariye'nin Kahve Durakları">
+  <meta property="og:description" content="Kadıköy Bahariye çevresinde 20 kahveci, canlı filtreler ve Google Maps yürüyüş rotası.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="theme-color" content="#B5793A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%23B5793A"/><path fill="%23F6F0E8" d="M18 24h23a9 9 0 0 1 0 18H26a8 8 0 0 1-8-8V24Zm25 5v8a4 4 0 0 0 0-8ZM21 45h27v4H21z"/></svg>'>
+  <style>
+    :root {
+      --paper: #f6f0e8;
+      --paper-2: #fffaf3;
+      --paper-3: #eadfd2;
+      --ink: #241a14;
+      --muted: #766b60;
+      --line: rgba(36, 26, 20, .14);
+      --primary: #b5793a;
+      --primary-dark: #7d4c24;
+      --green: #2f5d50;
+      --rose: #8f4b55;
+      --blue: #355b7f;
+      --shadow: 0 18px 45px rgba(36, 26, 20, .14);
+      --radius: 8px;
+      --container: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(181, 121, 58, .13), transparent 30rem),
+        linear-gradient(180deg, #fff7ec 0%, var(--paper) 34rem, #efe5d9 100%);
+      color: var(--ink);
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      padding-bottom: 94px;
+    }
+
+    body.sheet-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(47, 93, 80, .42);
+      outline-offset: 3px;
+    }
+
+    .page-shell {
+      overflow: clip;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 78svh;
+      display: grid;
+      align-items: end;
+      padding: 30px 18px 34px;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(135deg, rgba(36, 26, 20, .78), rgba(36, 26, 20, .25) 48%, rgba(181, 121, 58, .22)),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='900' viewBox='0 0 1400 900'%3E%3Crect width='1400' height='900' fill='%23704a2d'/%3E%3Cg opacity='.42'%3E%3Cpath d='M0 610C170 548 264 672 416 594c166-86 270-44 414 26 156 76 344-64 570 18v262H0Z' fill='%23c9975a'/%3E%3Cpath d='M0 0h1400v525c-126-34-234-25-325 28-150 88-290 18-438-28-164-51-304 32-446 13C114 528 54 492 0 458Z' fill='%23f1dfc5' opacity='.5'/%3E%3Cpath d='M180 190c68-54 156-79 264-74 118 5 199 71 318 80 137 11 239-60 386-47 75 7 142 32 202 75v178c-97-34-185-42-263-23-122 30-228 97-368 57-156-45-274-70-404 0-53 29-98 43-135 44Z' fill='%232f5d50' opacity='.48'/%3E%3C/g%3E%3Cg fill='none' stroke='%23fff7ec' stroke-width='2' opacity='.22'%3E%3Cpath d='M128 725c120-70 204-70 328 0s232 70 356 0 224-70 352 0'/%3E%3Cpath d='M220 240c76-42 152-42 228 0s152 42 228 0 152-42 228 0'/%3E%3Cpath d='M1020 486c58-34 116-34 174 0s116 34 174 0'/%3E%3C/g%3E%3C/svg%3E") center / cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 34%;
+      z-index: -1;
+      background: linear-gradient(180deg, transparent, var(--paper));
+    }
+
+    .hero-inner,
+    .filters-inner,
+    .content,
+    .footer-inner {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+    }
+
+    .hero-copy {
+      max-width: 760px;
+      color: #fffaf3;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, .28);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 7px 12px;
+      border: 1px solid rgba(255, 250, 243, .38);
+      background: rgba(255, 250, 243, .13);
+      border-radius: 999px;
+      backdrop-filter: blur(12px);
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .02em;
+    }
+
+    h1 {
+      margin: 18px 0 14px;
+      max-width: 10ch;
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(3.35rem, 17vw, 8.8rem);
+      line-height: .82;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 590px;
+      color: rgba(255, 250, 243, .9);
+      font-size: clamp(1rem, 3.9vw, 1.35rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      font-weight: 800;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fffaf3;
+      box-shadow: 0 12px 28px rgba(99, 55, 21, .22);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 250, 243, .12);
+      color: #fffaf3;
+      border-color: rgba(255, 250, 243, .34);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary {
+      background: #fffaf3;
+      border-color: var(--line);
+      color: var(--ink);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(36, 26, 20, .26);
+      box-shadow: 0 8px 20px rgba(36, 26, 20, .08);
+    }
+
+    .filters {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      padding: 10px 14px;
+      background: rgba(246, 240, 232, .86);
+      border-block: 1px solid rgba(36, 26, 20, .1);
+      backdrop-filter: blur(18px);
+    }
+
+    .filters-inner {
+      display: grid;
+      gap: 10px;
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .search-wrap {
+      position: relative;
+    }
+
+    .search-wrap span {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      color: var(--muted);
+      font-weight: 900;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    .search-input,
+    .sort-select {
+      width: 100%;
+      min-height: 48px;
+      border: 1px solid var(--line);
+      background: rgba(255, 250, 243, .9);
+      border-radius: var(--radius);
+      color: var(--ink);
+      box-shadow: 0 6px 20px rgba(36, 26, 20, .05);
+    }
+
+    .search-input {
+      padding: 0 14px 0 42px;
+    }
+
+    .sort-select {
+      padding: 0 38px 0 12px;
+      appearance: none;
+      background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+      background-position: calc(100% - 18px) 21px, calc(100% - 12px) 21px;
+      background-size: 6px 6px, 6px 6px;
+      background-repeat: no-repeat;
+      font-weight: 700;
+    }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 2px 0 4px;
+      scrollbar-width: none;
+    }
+
+    .chips::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      flex: 0 0 auto;
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 13px;
+      background: rgba(255, 250, 243, .78);
+      color: var(--ink);
+      font-size: .88rem;
+      font-weight: 800;
+    }
+
+    .chip[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fffaf3;
+      border-color: var(--ink);
+    }
+
+    .content {
+      padding: 30px 16px 44px;
+    }
+
+    .section-head {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(2rem, 8vw, 4.1rem);
+      line-height: .95;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 700px;
+    }
+
+    .result-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 18px 0;
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .clear-link {
+      border: 0;
+      background: transparent;
+      color: var(--primary-dark);
+      font-weight: 900;
+      padding: 8px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 104px 1fr;
+      min-height: 172px;
+      background: rgba(255, 250, 243, .86);
+      border: 1px solid rgba(36, 26, 20, .12);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(36, 26, 20, .07);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(36, 26, 20, .23);
+      box-shadow: var(--shadow);
+    }
+
+    .visual {
+      position: relative;
+      min-height: 100%;
+      overflow: hidden;
+      color: rgba(255, 250, 243, .9);
+      background:
+        radial-gradient(circle at 28% 22%, rgba(255, 250, 243, .48), transparent 19%),
+        linear-gradient(135deg, var(--tone-a), var(--tone-b));
+    }
+
+    .visual::before,
+    .visual::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(255, 250, 243, .36);
+      border-radius: 999px;
+    }
+
+    .visual::before {
+      width: 92px;
+      height: 92px;
+      right: -38px;
+      top: 16px;
+    }
+
+    .visual::after {
+      width: 54px;
+      height: 54px;
+      left: -18px;
+      bottom: 16px;
+    }
+
+    .monogram {
+      position: absolute;
+      left: 16px;
+      bottom: 15px;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .card-body {
+      display: grid;
+      gap: 10px;
+      padding: 14px;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      min-height: 28px;
+      border-radius: 999px;
+      padding: 5px 9px;
+      background: var(--badge-bg);
+      color: var(--badge-fg);
+      font-size: .74rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .route-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 42px;
+      min-height: 42px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffaf3;
+      color: var(--ink);
+      font-size: 1.35rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .route-toggle.is-selected {
+      background: var(--green);
+      color: #fffaf3;
+      border-color: var(--green);
+    }
+
+    .card h3 {
+      margin: 0;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.47rem;
+      line-height: 1.04;
+      letter-spacing: 0;
+    }
+
+    .address {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 1;
+      margin: 0;
+      min-height: 1.5em;
+      overflow: hidden;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 92px;
+      gap: 8px;
+      align-items: center;
+      margin-top: 2px;
+    }
+
+    .card-actions .btn {
+      min-height: 43px;
+      padding: 9px 10px;
+      font-size: .9rem;
+    }
+
+    .empty {
+      display: none;
+      margin: 34px 0;
+      padding: 28px 20px;
+      border: 1px dashed rgba(36, 26, 20, .22);
+      border-radius: var(--radius);
+      background: rgba(255, 250, 243, .64);
+      text-align: center;
+    }
+
+    .empty h3 {
+      margin: 0 0 6px;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.8rem;
+    }
+
+    .empty p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    .route-bar {
+      position: fixed;
+      z-index: 24;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      background: rgba(36, 26, 20, .95);
+      color: #fffaf3;
+      border: 1px solid rgba(255, 250, 243, .16);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 48px rgba(36, 26, 20, .28);
+      backdrop-filter: blur(18px);
+    }
+
+    .route-bar.is-visible {
+      display: flex;
+    }
+
+    body.sheet-open .route-bar {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(18px);
+    }
+
+    .route-count {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .route-count strong {
+      display: block;
+      font-size: .95rem;
+      line-height: 1.1;
+    }
+
+    .route-count span {
+      display: block;
+      color: rgba(255, 250, 243, .72);
+      font-size: .78rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .route-bar .btn {
+      flex: 0 0 auto;
+      min-height: 44px;
+      padding-inline: 12px;
+      box-shadow: none;
+    }
+
+    .route-clear {
+      flex: 0 0 auto;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255, 250, 243, .22);
+      border-radius: var(--radius);
+      background: transparent;
+      color: #fffaf3;
+      font-weight: 900;
+    }
+
+    .toast {
+      position: fixed;
+      z-index: 40;
+      left: 50%;
+      bottom: 78px;
+      width: min(calc(100vw - 24px), 460px);
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      background: var(--ink);
+      color: #fffaf3;
+      box-shadow: var(--shadow);
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease;
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      display: none;
+      background: rgba(18, 13, 9, .46);
+    }
+
+    .sheet-backdrop.is-open {
+      display: block;
+    }
+
+    .sheet {
+      position: fixed;
+      z-index: 31;
+      inset: auto 0 0;
+      max-height: min(88svh, 720px);
+      display: grid;
+      transform: translateY(104%);
+      transition: transform .26s ease;
+      border-radius: 16px 16px 0 0;
+      background: var(--paper-2);
+      box-shadow: 0 -22px 60px rgba(36, 26, 20, .28);
+      overflow: hidden;
+    }
+
+    .sheet.is-open {
+      transform: translateY(0);
+    }
+
+    .sheet-handle {
+      width: 44px;
+      height: 5px;
+      margin: 10px auto 2px;
+      border-radius: 999px;
+      background: rgba(36, 26, 20, .2);
+    }
+
+    .sheet-content {
+      display: grid;
+      gap: 12px;
+      overflow: auto;
+      padding: 12px 18px max(24px, calc(env(safe-area-inset-bottom) + 24px));
+    }
+
+    .sheet-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .sheet-title h2 {
+      margin: 8px 0 0;
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(1.9rem, 9vw, 2.65rem);
+      line-height: .94;
+      letter-spacing: 0;
+    }
+
+    .sheet-close {
+      flex: 0 0 auto;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      color: var(--ink);
+      font-weight: 900;
+      font-size: 1.4rem;
+    }
+
+    .detail-visual {
+      min-height: 126px;
+      border-radius: var(--radius);
+    }
+
+    .detail-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+    }
+
+    .detail-row {
+      display: grid;
+      gap: 3px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fffaf3;
+    }
+
+    .detail-row dt {
+      color: var(--muted);
+      font-size: .75rem;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .detail-row dd {
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .detail-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      position: sticky;
+      bottom: 0;
+      background: linear-gradient(180deg, rgba(255, 250, 243, 0), var(--paper-2) 24%);
+      padding-top: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      background: rgba(255, 250, 243, .56);
+    }
+
+    .footer-inner {
+      display: grid;
+      gap: 8px;
+      padding: 24px 16px 110px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .footer-inner strong {
+      color: var(--ink);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding-bottom: 78px;
+      }
+
+      .hero {
+        min-height: 72svh;
+        padding-inline: 26px;
+      }
+
+      .search-row {
+        grid-template-columns: 1fr 220px;
+      }
+
+      .content {
+        padding-inline: 22px;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card {
+        grid-template-columns: 1fr;
+      }
+
+      .visual {
+        min-height: 170px;
+      }
+
+      .route-bar {
+        left: 50%;
+        right: auto;
+        width: min(680px, calc(100vw - 28px));
+        transform: translateX(-50%);
+      }
+
+      body.sheet-open .route-bar {
+        transform: translate(-50%, 18px);
+      }
+
+      .sheet {
+        left: 50%;
+        right: auto;
+        bottom: 24px;
+        width: min(620px, calc(100vw - 32px));
+        border-radius: 16px;
+        transform: translate(-50%, calc(100% + 36px));
+      }
+
+      .sheet.is-open {
+        transform: translate(-50%, 0);
+      }
+
+      .detail-actions {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 980px) {
+      .hero {
+        min-height: 82svh;
+        padding-bottom: 54px;
+      }
+
+      .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .filters-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .section-head {
+        grid-template-columns: .85fr 1fr;
+        align-items: end;
+      }
+
+      .section-head p {
+        justify-self: end;
+        max-width: 540px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">20 mekan · Kadıköy, Bahariye ve çevresi</span>
+          <h1>Bahariye'nin Kahve Durakları</h1>
+          <p>Semt içinde yürüyerek keşfetmek için hazırlandı. Duraklarını seç, kendi kahve turunu oluştur ve Google Maps'te yürüyüş rotanı aç.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#mekanlar">Mekanları Keşfet</a>
+            <a class="btn btn-ghost" href="#rota">Kahve Rotası Oluştur</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="filters" aria-label="Mekan arama ve filtreleme">
+        <div class="filters-inner">
+          <div class="search-row">
+            <label class="search-wrap">
+              <span aria-hidden="true">⌕</span>
+              <span class="sr-only">Ada veya adrese göre ara</span>
+              <input id="searchInput" class="search-input" type="search" autocomplete="off" placeholder="Ada veya adrese göre ara">
+            </label>
+            <label>
+              <span class="sr-only">Sıralama</span>
+              <select id="sortSelect" class="sort-select">
+                <option value="default">Excel sırası</option>
+                <option value="street">Sokağa göre sırala</option>
+                <option value="name">Ada göre sırala</option>
+              </select>
+            </label>
+          </div>
+          <div id="categoryChips" class="chips" aria-label="Kategori filtresi"></div>
+        </div>
+      </section>
+
+      <section id="mekanlar" class="content">
+        <div class="section-head">
+          <h2>Kısa mesafede iyi duraklar</h2>
+          <p>Liste Bahariye ve yakın sokaklarındaki kayıtlı mekanlardan oluşur. Bilgiler Excel kaynağından gömülüdür; fotoğraf, puan, menü veya çalışma saati eklenmemiştir.</p>
+        </div>
+        <div class="result-meta">
+          <span id="resultCount">20 mekan gösteriliyor</span>
+          <button id="clearFilters" class="clear-link" type="button">Filtreleri temizle</button>
+        </div>
+        <div id="cardsGrid" class="grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty">
+          <h3>Aradığın kahveci bulunamadı</h3>
+          <p>Arama kelimesini veya kategori filtresini temizleyerek tekrar dene.</p>
+          <button class="btn btn-primary" type="button" data-clear-empty>Filtreleri Temizle</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <strong>Bahariye Kahve Rotası</strong>
+        <span>Hazırlanma tarihi: 4 Haziran 2026. Veri Kadıköy/Bahariye ve çevresindeki 20 kahveci kaydına aittir.</span>
+        <span>Kaynak bağlantıları doğrulama amaçlıdır; birincil aksiyon Google Maps üzerinden yürüyüş yol tarifidir.</span>
+      </div>
+    </footer>
+  </div>
+
+  <aside id="rota" class="route-bar" aria-live="polite" aria-label="Kahve rotası">
+    <div class="route-count">
+      <strong id="routeTitle">Rotam (0)</strong>
+      <span id="routeNames">Durak seçilmedi</span>
+    </div>
+    <a id="openRoute" class="btn btn-primary" href="#" target="_blank" rel="noopener" aria-disabled="true">Rotayı Aç</a>
+    <button id="clearRoute" class="route-clear" type="button" aria-label="Rotayı temizle">×</button>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="sheetBackdrop" class="sheet-backdrop" tabindex="-1"></div>
+  <section id="detailSheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-content">
+      <div class="sheet-head">
+        <div class="sheet-title">
+          <span id="detailBadge" class="badge">Kategori</span>
+          <h2 id="detailTitle">Mekan</h2>
+        </div>
+        <button id="sheetClose" class="sheet-close" type="button" aria-label="Detay panelini kapat">×</button>
+      </div>
+      <div id="detailVisual" class="visual detail-visual" aria-hidden="true"><span id="detailMonogram" class="monogram"></span></div>
+      <dl class="detail-list">
+        <div class="detail-row">
+          <dt>Adres</dt>
+          <dd id="detailAddress"></dd>
+        </div>
+        <div class="detail-row">
+          <dt>Telefon</dt>
+          <dd><a id="detailPhone" href="#"></a></dd>
+        </div>
+        <div class="detail-row">
+          <dt>Kaynak</dt>
+          <dd><a id="detailSource" href="#" target="_blank" rel="noopener">Kaynak bağlantısını aç</a></dd>
+        </div>
+      </dl>
+      <div class="detail-actions">
+        <a id="detailDirections" class="btn btn-primary" href="#" target="_blank" rel="noopener">Yol Tarifi Al</a>
+        <button id="detailRouteToggle" class="btn btn-secondary" type="button">Kahve Rotama Ekle</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const mekanlar = [
+      { no: 1, ad: "Tchibo Bahariye", telefon: "444 28 26", enlem: 40.987459, boylam: 29.028609, adres: "General Asım Gündüz Cad. No:33A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/tchibo_bahariye/145200714086/", kategori: "Zincir" },
+      { no: 2, ad: "Choco Port", telefon: "+90 535 030 15 95", enlem: 40.988385, boylam: 29.028807, adres: "General Asım Gündüz Cad. No:25/2, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/choco_port/118000671111/", kategori: "Bağımsız" },
+      { no: 3, ad: "Boston Coffee", telefon: "+90 554 937 91 59", enlem: 40.986921, boylam: 29.028088, adres: "General Asım Gündüz Cad. No:72A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com/maps/org/boston_coffee/78224278262/", kategori: "Bağımsız" },
+      { no: 4, ad: "Fazıl Bey'in Türk Kahvesi", telefon: "+90 216 346 16 15", enlem: 40.986465, boylam: 29.027936, adres: "General Asım Gündüz Cad. No:80/A-B, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com/maps/org/fazil_bey_in_turk_kahvesi/29903925324/", kategori: "Geleneksel Türk Kahvesi" },
+      { no: 5, ad: "Berti Coffee", telefon: "+90 532 131 50 21", enlem: 40.986295, boylam: 29.027792, adres: "General Asım Gündüz Cad. No:82C, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/berti_coffee/13627483388/", kategori: "Specialty" },
+      { no: 6, ad: "İstanbul Bahariye Coffy", telefon: "+90 850 955 20 12", enlem: 40.987575, boylam: 29.025914, adres: "Caferağa Mah., Sakız Gülü Sok. No:6A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/istanbul_bahariye_coffy/201008312703/", kategori: "Bağımsız" },
+      { no: 7, ad: "Hector Louis Coffee", telefon: "+90 530 366 14 83", enlem: 40.987473, boylam: 29.0256, adres: "Caferağa Mah., Sakız Gülü Sok. No:2A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/hector_louis_coffee/98848325579/", kategori: "Specialty" },
+      { no: 8, ad: "Bahariye Cafe", telefon: "+90 533 571 40 00", enlem: 40.988351, boylam: 29.028025, adres: "Caferağa Mah., Miralay Nazım Sok. No:2A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/bahariye_cafe/1174933936/", kategori: "Bağımsız" },
+      { no: 9, ad: "Yıldız Cafe", telefon: "+90 216 336 58 06", enlem: 40.98797, boylam: 29.028025, adres: "Caferağa Mah., Miralay Nazım Sok. No:13, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/yildiz_cafe/1231672611/", kategori: "Bağımsız" },
+      { no: 10, ad: "Coffee Station", telefon: "+90 216 700 11 19", enlem: 40.988725, boylam: 29.026947, adres: "Osmanağa Mah., Piriçavuş Sok. No:60B, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/coffee_station/74828762623/", kategori: "Bağımsız" },
+      { no: 11, ad: "Tchibo", telefon: "+90 216 348 79 71", enlem: 40.990127, boylam: 29.024019, adres: "Caferağa Mah., Muvakkıthane Cad. No:14A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/tchibo/191668845592/", kategori: "Zincir" },
+      { no: 12, ad: "Montag Coffee Roasters", telefon: "+90 850 582 07 47", enlem: 40.990012, boylam: 29.024225, adres: "Caferağa Mah., Muvakkıthane Cad. No:16/A, Kadıköy/İstanbul", kaynakUrl: "https://www.montagcoffee.com/pages/kadikoy", kategori: "Specialty" },
+      { no: 13, ad: "Espressolab Kadıköy", telefon: "444 84 64", enlem: 40.990427, boylam: 29.023651, adres: "Caferağa Mah., Muvakkıthane Cad. No:3A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/espressolab_kadikoy/150243116576/", kategori: "Zincir" },
+      { no: 14, ad: "Viyana Kahvesi", telefon: "+90 534 648 20 04", enlem: 40.990318, boylam: 29.023579, adres: "Caferağa Mah., Muvakkıthane Cad. No:4A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/viyana_kahvesi/214943273785/", kategori: "Geleneksel Türk Kahvesi" },
+      { no: 15, ad: "Bravo Coffee Roastery", telefon: "+90 530 415 22 30", enlem: 40.990066, boylam: 29.024513, adres: "Caferağa Mah., Muvakkıthane Cad. No:25-27, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/bravo_coffee_roastery/18462451949/", kategori: "Specialty" },
+      { no: 16, ad: "Doctrine Coffee", telefon: "+90 216 346 56 06", enlem: 40.987432, boylam: 29.02507, adres: "Caferağa Mah., Zuhal Sok. No:4/A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/doctrine_coffee/1740509053/", kategori: "Specialty" },
+      { no: 17, ad: "Mars", telefon: "+90 532 590 97 77", enlem: 40.987282, boylam: 29.025241, adres: "Caferağa Mah., Zuhal Sok. No:3A, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/mars/102165232367/", kategori: "Bağımsız" },
+      { no: 18, ad: "Corto Coffee", telefon: "+90 542 823 13 04", enlem: 40.986506, boylam: 29.029651, adres: "Halil Ethem Sok. No:18, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/corto_coffee/178043603635/", kategori: "Specialty" },
+      { no: 19, ad: "Starbucks", telefon: "+90 216 450 36 45", enlem: 40.989256, boylam: 29.028699, adres: "Osmanağa Mah., Serasker Cad. No:124, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/starbucks/223867629118/", kategori: "Zincir" },
+      { no: 20, ad: "Kahveci Zeynel Bey", telefon: "+90 216 347 10 46", enlem: 40.990413, boylam: 29.024693, adres: "Caferağa Mah., Mühürdar Cad. No:13, Kadıköy/İstanbul", kaynakUrl: "https://yandex.com.tr/maps/org/kahveci_zeynel_bey/1025557232/", kategori: "Geleneksel Türk Kahvesi" }
+    ];
+
+    const kategoriStilleri = {
+      "Specialty": { badgeBg: "#dcece4", badgeFg: "#1f493e", a: "#2f5d50", b: "#8fb9a7" },
+      "Geleneksel Türk Kahvesi": { badgeBg: "#f0dcc5", badgeFg: "#7d4c24", a: "#8a4d2b", b: "#d9a361" },
+      "Zincir": { badgeBg: "#dfe8f2", badgeFg: "#284c70", a: "#355b7f", b: "#89a8c5" },
+      "Bağımsız": { badgeBg: "#f1dfe2", badgeFg: "#733943", a: "#8f4b55", b: "#d79aa1" }
+    };
+
+    const maxDurak = 9;
+    const state = {
+      query: "",
+      kategori: "Tümü",
+      sort: "default",
+      rota: [],
+      aktifMekan: null
+    };
+
+    const els = {
+      grid: document.querySelector("#cardsGrid"),
+      chips: document.querySelector("#categoryChips"),
+      search: document.querySelector("#searchInput"),
+      sort: document.querySelector("#sortSelect"),
+      count: document.querySelector("#resultCount"),
+      clear: document.querySelector("#clearFilters"),
+      empty: document.querySelector("#emptyState"),
+      toast: document.querySelector("#toast"),
+      routeBar: document.querySelector("#rota"),
+      routeTitle: document.querySelector("#routeTitle"),
+      routeNames: document.querySelector("#routeNames"),
+      openRoute: document.querySelector("#openRoute"),
+      clearRoute: document.querySelector("#clearRoute"),
+      sheet: document.querySelector("#detailSheet"),
+      backdrop: document.querySelector("#sheetBackdrop"),
+      closeSheet: document.querySelector("#sheetClose"),
+      detailBadge: document.querySelector("#detailBadge"),
+      detailTitle: document.querySelector("#detailTitle"),
+      detailVisual: document.querySelector("#detailVisual"),
+      detailMonogram: document.querySelector("#detailMonogram"),
+      detailAddress: document.querySelector("#detailAddress"),
+      detailPhone: document.querySelector("#detailPhone"),
+      detailSource: document.querySelector("#detailSource"),
+      detailDirections: document.querySelector("#detailDirections"),
+      detailRouteToggle: document.querySelector("#detailRouteToggle")
+    };
+
+    function normalize(text) {
+      return String(text || "")
+        .toLocaleLowerCase("tr-TR")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function getStreet(adres) {
+      const match = adres.match(/(?:Mah\.,\s*)?([^,]+?(?:Cad\.|Sok\.))/);
+      return match ? match[1].trim() : adres.split(",")[0].trim();
+    }
+
+    function monogram(ad) {
+      const words = ad.replace(/['’]/g, "").split(/\s+/).filter(Boolean);
+      if (words.length === 1) return words[0].slice(0, 2).toLocaleUpperCase("tr-TR");
+      return words.slice(0, 2).map(word => word[0]).join("").toLocaleUpperCase("tr-TR");
+    }
+
+    function telHref(telefon) {
+      const cleaned = telefon.replace(/[^+\d]/g, "");
+      return `tel:${cleaned}`;
+    }
+
+    function coords(mekan) {
+      return `${mekan.enlem},${mekan.boylam}`;
+    }
+
+    function mapsDirectionsUrl(mekan) {
+      return `https://www.google.com/maps/dir/?api=1&destination=${coords(mekan)}&travelmode=walking`;
+    }
+
+    function mapsMultiRouteUrl(selected) {
+      if (!selected.length) return "#";
+      if (selected.length === 1) return mapsDirectionsUrl(selected[0]);
+      const destination = selected[selected.length - 1];
+      const waypoints = selected.slice(0, -1).map(coords).join("%7C");
+      return `https://www.google.com/maps/dir/?api=1&destination=${coords(destination)}&waypoints=${waypoints}&travelmode=walking`;
+    }
+
+    function applyCategoryStyle(el, kategori) {
+      const style = kategoriStilleri[kategori];
+      el.style.setProperty("--badge-bg", style.badgeBg);
+      el.style.setProperty("--badge-fg", style.badgeFg);
+      el.style.setProperty("--tone-a", style.a);
+      el.style.setProperty("--tone-b", style.b);
+    }
+
+    function showToast(message) {
+      window.clearTimeout(showToast.timer);
+      els.toast.textContent = message;
+      els.toast.classList.add("is-visible");
+      showToast.timer = window.setTimeout(() => els.toast.classList.remove("is-visible"), 2800);
+    }
+
+    function selectedMekanlar() {
+      return state.rota.map(no => mekanlar.find(mekan => mekan.no === no)).filter(Boolean);
+    }
+
+    function toggleRota(no) {
+      const index = state.rota.indexOf(no);
+      if (index >= 0) {
+        state.rota.splice(index, 1);
+      } else {
+        if (state.rota.length >= maxDurak) {
+          showToast("Google Maps bağlantısını kısa tutmak için rota en fazla 9 durakla sınırlı.");
+          return;
+        }
+        state.rota.push(no);
+      }
+      render();
+      updateDetailRouteButton();
+    }
+
+    function getFiltered() {
+      const q = normalize(state.query);
+      let result = mekanlar.filter(mekan => {
+        const matchesQuery = !q || normalize(`${mekan.ad} ${mekan.adres}`).includes(q);
+        const matchesCategory = state.kategori === "Tümü" || mekan.kategori === state.kategori;
+        return matchesQuery && matchesCategory;
+      });
+
+      if (state.sort === "street") {
+        result = [...result].sort((a, b) => getStreet(a.adres).localeCompare(getStreet(b.adres), "tr") || a.no - b.no);
+      }
+
+      if (state.sort === "name") {
+        result = [...result].sort((a, b) => a.ad.localeCompare(b.ad, "tr"));
+      }
+
+      return result;
+    }
+
+    function renderChips() {
+      const kategoriler = ["Tümü", ...Array.from(new Set(mekanlar.map(mekan => mekan.kategori)))];
+      els.chips.innerHTML = kategoriler.map(kategori => `
+        <button class="chip" type="button" aria-pressed="${state.kategori === kategori}" data-category="${kategori}">
+          ${kategori}
+        </button>
+      `).join("");
+    }
+
+    function renderCards(list) {
+      els.grid.innerHTML = list.map(mekan => {
+        const selected = state.rota.includes(mekan.no);
+        const style = kategoriStilleri[mekan.kategori];
+        return `
+          <article class="card" style="--badge-bg:${style.badgeBg};--badge-fg:${style.badgeFg};--tone-a:${style.a};--tone-b:${style.b};" data-card="${mekan.no}">
+            <div class="visual" aria-hidden="true"><span class="monogram">${monogram(mekan.ad)}</span></div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="badge">${mekan.kategori}</span>
+                <button class="route-toggle ${selected ? "is-selected" : ""}" type="button" data-route="${mekan.no}" aria-label="${mekan.ad} mekanını kahve rotasına ${selected ? "çıkar" : "ekle"}" aria-pressed="${selected}">
+                  ${selected ? "✓" : "+"}
+                </button>
+              </div>
+              <h3>${mekan.ad}</h3>
+              <p class="address">${mekan.adres}</p>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="${mapsDirectionsUrl(mekan)}" target="_blank" rel="noopener" aria-label="${mekan.ad} için Google Maps yürüyüş yol tarifi al">Yol Tarifi Al</a>
+                <button class="btn btn-secondary" type="button" data-detail="${mekan.no}" aria-label="${mekan.ad} detayını aç">Detay</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function updateRouteBar() {
+      const selected = selectedMekanlar();
+      const count = selected.length;
+      els.routeBar.classList.toggle("is-visible", count > 0);
+      els.routeTitle.textContent = `Rotam (${count})`;
+      els.routeNames.textContent = count ? selected.map(mekan => mekan.ad).join(" → ") : "Durak seçilmedi";
+      els.openRoute.href = mapsMultiRouteUrl(selected);
+      els.openRoute.setAttribute("aria-disabled", String(count === 0));
+    }
+
+    function render() {
+      const list = getFiltered();
+      renderChips();
+      renderCards(list);
+      els.count.textContent = `${list.length} mekan gösteriliyor`;
+      els.empty.style.display = list.length ? "none" : "block";
+      updateRouteBar();
+    }
+
+    function openDetail(no) {
+      const mekan = mekanlar.find(item => item.no === no);
+      if (!mekan) return;
+      state.aktifMekan = mekan;
+      applyCategoryStyle(els.detailBadge, mekan.kategori);
+      applyCategoryStyle(els.detailVisual, mekan.kategori);
+      els.detailBadge.textContent = mekan.kategori;
+      els.detailTitle.textContent = mekan.ad;
+      els.detailMonogram.textContent = monogram(mekan.ad);
+      els.detailAddress.textContent = mekan.adres;
+      els.detailPhone.textContent = mekan.telefon;
+      els.detailPhone.href = telHref(mekan.telefon);
+      els.detailSource.href = mekan.kaynakUrl;
+      els.detailDirections.href = mapsDirectionsUrl(mekan);
+      els.detailDirections.setAttribute("aria-label", `${mekan.ad} için Google Maps yürüyüş yol tarifi al`);
+      updateDetailRouteButton();
+      document.body.classList.add("sheet-open");
+      els.backdrop.classList.add("is-open");
+      els.sheet.classList.add("is-open");
+      window.setTimeout(() => els.closeSheet.focus(), 40);
+    }
+
+    function closeDetail() {
+      document.body.classList.remove("sheet-open");
+      els.backdrop.classList.remove("is-open");
+      els.sheet.classList.remove("is-open");
+      state.aktifMekan = null;
+    }
+
+    function updateDetailRouteButton() {
+      if (!state.aktifMekan) return;
+      const selected = state.rota.includes(state.aktifMekan.no);
+      els.detailRouteToggle.textContent = selected ? "Rotadan Çıkar" : "Kahve Rotama Ekle";
+      els.detailRouteToggle.setAttribute("aria-pressed", String(selected));
+    }
+
+    function clearFilters() {
+      state.query = "";
+      state.kategori = "Tümü";
+      state.sort = "default";
+      els.search.value = "";
+      els.sort.value = "default";
+      render();
+    }
+
+    document.addEventListener("click", event => {
+      const categoryButton = event.target.closest("[data-category]");
+      if (categoryButton) {
+        state.kategori = categoryButton.dataset.category;
+        render();
+        return;
+      }
+
+      const detailButton = event.target.closest("[data-detail]");
+      if (detailButton) {
+        openDetail(Number(detailButton.dataset.detail));
+        return;
+      }
+
+      const routeButton = event.target.closest("[data-route]");
+      if (routeButton) {
+        toggleRota(Number(routeButton.dataset.route));
+        return;
+      }
+
+      if (event.target.closest("[data-clear-empty]")) {
+        clearFilters();
+      }
+    });
+
+    els.search.addEventListener("input", event => {
+      state.query = event.target.value;
+      render();
+    });
+
+    els.sort.addEventListener("change", event => {
+      state.sort = event.target.value;
+      render();
+    });
+
+    els.clear.addEventListener("click", clearFilters);
+
+    els.clearRoute.addEventListener("click", () => {
+      state.rota = [];
+      render();
+      updateDetailRouteButton();
+    });
+
+    els.openRoute.addEventListener("click", event => {
+      if (!state.rota.length) event.preventDefault();
+    });
+
+    els.closeSheet.addEventListener("click", closeDetail);
+    els.backdrop.addEventListener("click", closeDetail);
+
+    els.detailRouteToggle.addEventListener("click", () => {
+      if (state.aktifMekan) toggleRota(state.aktifMekan.no);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && els.sheet.classList.contains("is-open")) {
+        closeDetail();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>
